@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Werewolf Mod Master V12</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2 style="text-align:center; color:var(--accent);">🐺 Werewolf Mod Master V12</h2>
+
+    <div id="setupSection" class="section">
+        <h3>1. ตั้งค่าผู้เล่น & บทบาท</h3>
+        <div style="display:flex; gap:5px; margin-bottom:15px;">
+            <input type="text" id="playerName" style="flex:1;" placeholder="ระบุชื่อเพื่อน...">
+            <button onclick="addPlayer()" style="background:#238636; color:white;">+ เพิ่ม</button>
+        </div>
+        <div id="setupList"></div>
+        <button id="startBtn" class="btn-main" onclick="startGame()" disabled>เริ่มเกม (ต้องมีคู่รัก 2 คน)</button>
+        <div style="display:grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top:10px;">
+            <button onclick="resetRolesOnly()" style="background:#444; font-size:11px;">ล้างบทบาท (เก็บชื่อ)</button>
+            <button onclick="clearAllData()" style="background:#222; font-size:11px;">ลบข้อมูลทั้งหมด</button>
+        </div>
+    </div>
+
+    <div id="gameSection" class="section hidden">
+        <div style="display:flex; justify-content: space-between; align-items: center;">
+            <h3 id="phaseTitle">🌙 กลางคืน</h3>
+            <button id="phaseBtn" onclick="togglePhase()" style="background:var(--day); color:black;">ไปที่กลางวัน ☀️</button>
+        </div>
+        <div id="gameLog" class="log">> ยินดีต้อนรับ...</div>
+        <div id="activeList" style="margin-top:15px;"></div>
+        <button onclick="backToSetup()" style="background:none; color:#555; width:100%; margin-top:20px; font-size:11px;">กลับหน้าตั้งค่า</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

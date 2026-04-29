@@ -1,0 +1,110 @@
+:root {
+    --bg: #0d1117;
+    --accent: #e94560;
+    --card: #161b22;
+    --night: #1a1a40;
+    --day: #f39c12;
+    --hunter: #ff9f43;
+}
+
+body {
+    font-family: 'Tahoma', sans-serif;
+    background: var(--bg);
+    color: #c9d1d9;
+    padding: 15px;
+    margin: 0;
+}
+
+.container {
+    max-width: 600px;
+    margin: auto;
+}
+
+.section {
+    background: var(--card);
+    padding: 15px;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #30363d;
+}
+
+.player-item {
+    background: rgba(255,255,255,0.03);
+    padding: 12px;
+    margin-bottom: 8px;
+    border-radius: 8px;
+    border: 1px solid #444;
+}
+
+.dead {
+    opacity: 0.4;
+    background: #000 !important;
+    border-color: #f00;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 12px;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+button:disabled {
+    opacity: 0.1;
+    cursor: not-allowed;
+}
+
+.btn-main {
+    background: var(--accent);
+    color: white;
+    width: 100%;
+    padding: 15px;
+    font-size: 1.1rem;
+}
+
+.btn-vote { background: var(--day); color: black; }
+.btn-kill { background: #ff4d4d; color: white; }
+.btn-save { background: #00ffcc; color: black; }
+.btn-seer { background: #58a6ff; color: white; }
+
+.btn-hunter-fire {
+    background: var(--hunter);
+    color: black;
+    animation: blink 1s infinite;
+}
+
+@keyframes blink {
+    0% { opacity: 1; }
+    50% { opacity: 0.5; }
+    100% { opacity: 1; }
+}
+
+.status-badge {
+    font-size: 10px;
+    padding: 2px 6px;
+    border-radius: 5px;
+    margin-left: 5px;
+    font-weight: bold;
+}
+
+.log {
+    color: #58a6ff;
+    font-size: 14px;
+    margin-top: 10px;
+    min-height: 40px;
+    border-top: 1px solid #333;
+    padding-top: 10px;
+    line-height: 1.5;
+}
+
+.hidden { display: none; }
+
+select, input {
+    background: #0d1117;
+    color: white;
+    border: 1px solid #30363d;
+    padding: 8px;
+    border-radius: 5px;
+}
